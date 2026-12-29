@@ -74,7 +74,7 @@ folder.
 
 ### Build the server
 
-You need Go 1.27 or later.
+You need Go 1.27.5 or later.
 
 ```sh
 cd server
